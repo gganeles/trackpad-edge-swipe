@@ -1,0 +1,18 @@
+[package]
+name = "trackpad-edge-swipe"
+version = "0.1.0"
+edition = "2024"
+description = "Configurable multi-finger trackpad edge swipe gestures on Linux evdev"
+license = "MIT"
+repository = "https://github.com/gganeles/trackpad-edge-swipe"
+readme = "README.md"
+keywords = ["linux", "evdev", "trackpad", "gestures"]
+categories = ["hardware-support", "os::linux-apis"]
+
+
+
+[dependencies]
+evdev = "0.13.2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+thiserror = "1"
