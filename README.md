@@ -1,4 +1,4 @@
-# edge-swipe
+# trackpad-edge-swipe
 
 Configurable multi-finger trackpad edge swipe gestures for Linux evdev.
 
